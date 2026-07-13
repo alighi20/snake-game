@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <main class="game-shell">
+    <section class="game-card">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-badge"></div>
+          <div>
+            <h1>Snake Game</h1>
+            <p>بازی مار با استایل مدرن و حرفه‌ای</p>
+          </div>
+        </div>
+
+        <div class="scoreboard">
+          <div class="score-box">
+            <span class="label">امتیاز</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="score-box highlight">
+            <span class="label">رکورد</span>
+            <strong id="highScore">0</strong>
+          </div>
+        </div>
+      </header>
+
+      <section class="game-stage">
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+        <div id="overlay" class="overlay">
+          <div class="overlay-panel">
+            <h2 id="overlayTitle">شروع بازی</h2>
+            <p>با کلیدهای جهت‌دار حرکت کن و رکوردت را بشکن.</p>
+            <button id="restartBtn" type="button">شروع / بازی دوباره</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="controls-hint">
+        <span>کنترل با جهت‌ها</span>
+        <span class="dot"></span>
+        <span>هر ۵ امتیاز، سرعت بیشتر می‌شود</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
